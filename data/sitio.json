@@ -1,0 +1,81 @@
+{
+  "dominio": "adrianocittadiniromano.com.ar",
+  "perfil": {
+    "saludo": "Hola, soy",
+    "nombre": "Adriano Cittadini Romano",
+    "presentacion": "Estudio Ingeniería Electromecánica en la UTN Facultad Regional Chubut. Armo apps, imprimo en 3D y hago videos. Acá junto todo lo que voy haciendo.",
+    "foto": "",
+    "ubicacion": "Puerto Madryn, Chubut"
+  },
+  "proyectos": [
+    {
+      "etiqueta": "App",
+      "titulo": "Trucardo",
+      "texto": "Mi app para jugar al truco",
+      "link": "https://trucardo.com.ar",
+      "color": "violeta"
+    },
+    {
+      "etiqueta": "Emprendimiento",
+      "titulo": "Gaiman 3D",
+      "texto": "Pyme de impresión 3D, en armado",
+      "link": "",
+      "color": "naranja"
+    },
+    {
+      "etiqueta": "Ingeniería Electromecánica",
+      "titulo": "UTN Facultad Regional Chubut",
+      "texto": "La carrera que estoy cursando",
+      "link": "",
+      "color": "amarillo",
+      "ancho": true
+    },
+    {
+      "etiqueta": "YouTube",
+      "titulo": "Mis canales",
+      "texto": "",
+      "color": "blanco",
+      "ancho": "completo",
+      "links": [
+        {
+          "texto": "@adrianoYT2003",
+          "link": "https://www.youtube.com/@adrianoYT2003"
+        },
+        {
+          "texto": "@AdrianoGrandTeftAuto",
+          "link": "https://www.youtube.com/@AdrianoGrandTeftAuto"
+        },
+        {
+          "texto": "@Adriano2003YT",
+          "link": "https://www.youtube.com/@Adriano2003YT"
+        },
+        {
+          "texto": "@AdrianoCR2003",
+          "link": "https://www.youtube.com/@AdrianoCR2003"
+        }
+      ]
+    }
+  ],
+  "redes": [
+    {
+      "nombre": "Instagram",
+      "link": "https://www.instagram.com/adriano_cittadini_romano/"
+    },
+    {
+      "nombre": "YouTube · @adrianoYT2003",
+      "link": "https://www.youtube.com/@adrianoYT2003"
+    },
+    {
+      "nombre": "YouTube · @AdrianoGrandTeftAuto",
+      "link": "https://www.youtube.com/@AdrianoGrandTeftAuto"
+    },
+    {
+      "nombre": "YouTube · @Adriano2003YT",
+      "link": "https://www.youtube.com/@Adriano2003YT"
+    },
+    {
+      "nombre": "YouTube · @AdrianoCR2003",
+      "link": "https://www.youtube.com/@AdrianoCR2003"
+    }
+  ]
+}
