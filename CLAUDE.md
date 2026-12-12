@@ -6,4 +6,4 @@
 - Contenido en `data/sitio.json`; textos en español rioplatense. No inventar números, logros ni nombres de canales.
 - Pendiente: foto (va en `public/img/` + `perfil.foto`). Sin sección de libros ni WhatsApp por ahora.
 - Proyectos: Trucardo (trucardo.com.ar), Gaiman 3D (pyme de impresión 3D en armado), 4 canales de YouTube, Ing. Electromecánica en UTN FR Chubut.
-- Canal @AdrianoCR2003 = Adriano Economía (confirmado). Los otros 3 canales: nombre sin confirmar, se muestran por @usuario.
+- Canales: @adrianoYT2003 = Adriano Cittadini Romano (personal), @AdrianoGrandTeftAuto = Adriano GTA, @Adriano2003YT = CHITTA CON DOBLE T, @AdrianoCR2003 = Adriano Economía.
