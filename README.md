@@ -39,7 +39,11 @@ Las redes van en `redes` con `nombre` y `link`.
 
 Guardá la foto en `public/img/` (por ejemplo `public/img/adriano.jpg`, cuadrada, ~400×400) y poné `"foto": "/img/adriano.jpg"` en `perfil`. Mientras esté vacío se ve un círculo con un ícono.
 
-## Publicar en Cloudflare Pages
+## Publicar en Cloudflare (Workers)
+
+El repo está conectado como proyecto de Workers `personal-web`: deploy command `npx wrangler deploy`, rama `main`. `wrangler.jsonc` corre `node build.mjs` y sirve `dist/`. `dist/` también está en el repo: después de editar, corré `node build.mjs` y commiteá.
+
+### Alternativa: Cloudflare Pages
 
 Conectar este repo en Cloudflare Pages con:
 

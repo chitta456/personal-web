@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "personal-web",
+  "compatibility_date": "2026-12-01",
+  // Regenera dist/ desde data/sitio.json antes de cada deploy.
+  "build": { "command": "node build.mjs" },
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}
