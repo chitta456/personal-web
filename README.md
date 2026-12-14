@@ -31,6 +31,7 @@ Agregá un bloque a `proyectos` en `data/sitio.json`:
 - `color`: `violeta`, `naranja`, `amarillo`, `verde`, `blanco` u `oscuro`.
 - `link`: dejalo en `""` si todavía no tiene web (la tarjeta no es clickeable).
 - `"ancho": true` ocupa dos columnas; `"ancho": "completo"` ocupa todo el ancho.
+- `"visible": false` oculta el proyecto (o una red) sin borrarlo.
 - `"links": [{ "texto": "...", "link": "..." }]` muestra una lista de botones (como la tarjeta de canales de YouTube).
 
 Las redes van en `redes` con `nombre` y `link`.

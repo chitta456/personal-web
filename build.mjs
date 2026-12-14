@@ -2,6 +2,10 @@
 import { readFileSync, writeFileSync, mkdirSync, rmSync, cpSync, existsSync } from 'node:fs';
 
 const d = JSON.parse(readFileSync('data/sitio.json', 'utf8'));
+// "visible": false oculta un proyecto o red sin borrarlo del JSON.
+const visible = x => x.visible !== false;
+d.proyectos = d.proyectos.filter(visible);
+d.redes = d.redes.filter(visible);
 const esc = (s = '') => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const COLORES = ['violeta', 'naranja', 'amarillo', 'verde', 'blanco', 'oscuro'];
 
@@ -32,7 +36,7 @@ const tarjeta = p => {
 
 const { perfil } = d;
 const foto = perfil.foto
-  ? `<img class="foto" src="${esc(perfil.foto)}" alt="Foto de ${esc(perfil.nombre)}" width="112" height="112">`
+  ? `<img class="foto" src="${esc(perfil.foto)}" alt="${esc(perfil.nombre)}" width="112" height="112">`
   : `<div class="foto foto-vacia" aria-hidden="true"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg></div>`;
 
 const url = `https://${d.dominio}/`;

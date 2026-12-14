@@ -4,7 +4,7 @@
     "saludo": "Hola, soy",
     "nombre": "Adriano Cittadini Romano",
     "presentacion": "Estudio Ingeniería Electromecánica en la UTN Facultad Regional Chubut. Armo apps, imprimo en 3D y hago videos. Acá junto todo lo que voy haciendo.",
-    "foto": "",
+    "foto": "/img/adriano.webp",
     "ubicacion": "Puerto Madryn, Chubut"
   },
   "proyectos": [
@@ -53,7 +53,8 @@
           "texto": "Adriano Economía · @AdrianoCR2003",
           "link": "https://www.youtube.com/@AdrianoCR2003"
         }
-      ]
+      ],
+      "visible": false
     }
   ],
   "redes": [
@@ -63,19 +64,23 @@
     },
     {
       "nombre": "YouTube · Adriano Cittadini Romano",
-      "link": "https://www.youtube.com/@adrianoYT2003"
+      "link": "https://www.youtube.com/@adrianoYT2003",
+      "visible": false
     },
     {
       "nombre": "YouTube · Adriano GTA",
-      "link": "https://www.youtube.com/@AdrianoGrandTeftAuto"
+      "link": "https://www.youtube.com/@AdrianoGrandTeftAuto",
+      "visible": false
     },
     {
       "nombre": "YouTube · CHITTA CON DOBLE T",
-      "link": "https://www.youtube.com/@Adriano2003YT"
+      "link": "https://www.youtube.com/@Adriano2003YT",
+      "visible": false
     },
     {
       "nombre": "YouTube · Adriano Economía",
-      "link": "https://www.youtube.com/@AdrianoCR2003"
+      "link": "https://www.youtube.com/@AdrianoCR2003",
+      "visible": false
     }
   ]
 }
