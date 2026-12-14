@@ -42,7 +42,7 @@ Guardá la foto en `public/img/` (por ejemplo `public/img/adriano.jpg`, cuadrada
 
 ## Publicar en Cloudflare (Workers)
 
-El repo está conectado como proyecto de Workers `personal-web`: deploy command `npx wrangler deploy`, rama `main`. `wrangler.jsonc` corre `node build.mjs` y sirve `dist/`. `dist/` también está en el repo: después de editar, corré `node build.mjs` y commiteá.
+El repo está conectado como proyecto de Workers `personal-web`: deploy command `npx wrangler deploy`, rama `main`. `wrangler.jsonc` sirve `dist/`, que está en el repo: después de editar, corré `node build.mjs` y commiteá.
 
 ### Alternativa: Cloudflare Pages
 

@@ -7,5 +7,5 @@
 - Foto: public/img/adriano.webp. Sin sección de libros ni WhatsApp por ahora.
 - Proyectos: Trucardo (trucardo.com.ar), Gaiman 3D (pyme de impresión 3D en armado), 4 canales de YouTube, Ing. Electromecánica en UTN FR Chubut.
 - Canales: @adrianoYT2003 = Adriano Cittadini Romano (personal), @AdrianoGrandTeftAuto = Adriano GTA, @Adriano2003YT = CHITTA CON DOBLE T, @AdrianoCR2003 = Adriano Economía.
-- Deploy: Cloudflare Workers (proyecto "personal-web", `npx wrangler deploy`), config en wrangler.jsonc: build `node build.mjs` + assets ./dist. dist/ se versiona por si el build no corre: correr `node build.mjs` antes de commitear.
+- Deploy: Cloudflare Workers (proyecto "personal-web", `npx wrangler deploy`), config en wrangler.jsonc: solo assets ./dist (sin build). dist/ se versiona: correr `node build.mjs` antes de commitear.
 - YouTube oculto por pedido de Adriano (visible:false en sitio.json), no borrar.
