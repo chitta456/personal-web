@@ -37,6 +37,17 @@
       "imagenAlt": "Logo de Gaiman 3D"
     },
     {
+      "etiqueta": "Canal de YouTube",
+      "titulo": "Era Ficción",
+      "texto": "Mi canal sobre la ciencia que antes era ficción",
+      "link": "https://www.youtube.com/@EraFiccion",
+      "color": "oscuro",
+      "ancho": true,
+      "imagen": "/img/era-ficcion.webp",
+      "imagenAlt": "Ilustración de un cohete delante de la luna",
+      "imagenAlCostado": true
+    },
+    {
       "etiqueta": "Ingeniería Electromecánica",
       "titulo": "UTN Facultad Regional Chubut",
       "texto": "La carrera que estoy cursando",
