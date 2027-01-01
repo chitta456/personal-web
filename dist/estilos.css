@@ -61,6 +61,9 @@ h2.titulo-seccion{position:absolute;width:1px;height:1px;overflow:hidden;clip:re
 
 footer{font-size:13px;color:var(--tinta-suave);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:16px 8px 0}
 
+@media (min-width:1001px){
+  .foto{width:176px;height:176px}
+}
 @media (max-width:1000px){
   .grilla{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
