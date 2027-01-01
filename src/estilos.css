@@ -11,7 +11,7 @@ a{color:inherit}
 .salto{position:absolute;left:-9999px;top:8px;background:var(--amarillo);color:var(--tinta);padding:10px 14px;border-radius:12px;font-weight:600;z-index:10}
 .salto:focus{left:8px}
 .contenedor{max-width:1160px;margin:0 auto;padding:32px 24px 48px;display:flex;flex-direction:column;gap:16px}
-.grilla{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));grid-auto-flow:dense;gap:16px}
+.grilla{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-flow:dense;gap:16px}
 .tile{border-radius:var(--radio);padding:28px;display:flex;flex-direction:column;justify-content:space-between;gap:24px;min-height:182px;text-decoration:none;transition:transform .2s}
 a.tile:hover{transform:scale(1.02) rotate(-.5deg)}
 a.tile:focus-visible,.redes a:focus-visible{outline:3px solid var(--violeta);outline-offset:3px}
@@ -25,6 +25,15 @@ a.tile:focus-visible,.redes a:focus-visible{outline:3px solid var(--violeta);out
 .chips a:hover{background:var(--violeta);color:#fff}
 .chips a:focus-visible{outline:3px solid var(--violeta);outline-offset:3px}
 h2.titulo-seccion{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* Tarjeta con imagen: arriba, o al costado con "imagenAlCostado" */
+.con-imagen{padding:0;gap:0;overflow:hidden;justify-content:flex-start}
+.tile-imagen{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.ancho .tile-imagen{aspect-ratio:964/400}
+.tile-cuerpo{flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:20px 24px 24px}
+.al-costado{flex-direction:row}
+.al-costado .tile-imagen{width:42%;aspect-ratio:auto;height:auto;min-height:240px;flex:none}
+.al-costado .tile-cuerpo{padding:28px}
 
 /* Colores de tarjeta: en sitio.json usar violeta, naranja, amarillo, verde, blanco u oscuro */
 .c-violeta{background:var(--violeta);color:#fff}.c-violeta .etiqueta{color:#DCD8FF}.c-violeta .bajada{color:#E6E3FF}
@@ -52,8 +61,15 @@ h2.titulo-seccion{position:absolute;width:1px;height:1px;overflow:hidden;clip:re
 
 footer{font-size:13px;color:var(--tinta-suave);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:16px 8px 0}
 
+@media (max-width:1000px){
+  .grilla{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
 @media (max-width:620px){
+  .grilla{grid-template-columns:minmax(0,1fr)}
   .contenedor{padding:16px 14px 32px}
+  .tile-imagen{aspect-ratio:16/9}
+  .al-costado .tile-imagen{min-height:200px}
+  .al-costado .tile-cuerpo{padding:20px}
   .inicio,.ancho{grid-column:span 1}
   .inicio{grid-row:auto;padding:28px;min-height:0}
   .titulo{font-size:26px}
