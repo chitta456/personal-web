@@ -29,7 +29,7 @@ h2.titulo-seccion{position:absolute;width:1px;height:1px;overflow:hidden;clip:re
 /* Tarjeta con imagen: arriba, o al costado con "imagenAlCostado" */
 .con-imagen{padding:0;gap:0;overflow:hidden;justify-content:flex-start}
 .tile-imagen{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
-.ancho .tile-imagen{aspect-ratio:964/400}
+.ancho .tile-imagen,.completo .tile-imagen{aspect-ratio:964/400}
 .tile-cuerpo{flex:1;display:flex;flex-direction:column;justify-content:space-between;gap:14px;padding:20px 24px 24px}
 .al-costado{flex-direction:row}
 .al-costado .tile-imagen{width:42%;aspect-ratio:auto;height:auto;min-height:240px;flex:none}
@@ -66,6 +66,7 @@ footer{font-size:13px;color:var(--tinta-suave);display:flex;justify-content:spac
 }
 @media (max-width:1000px){
   .grilla{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .al-costado .tile-imagen{aspect-ratio:16/10}
 }
 @media (max-width:620px){
   .grilla{grid-template-columns:minmax(0,1fr)}

@@ -31,7 +31,7 @@ Agregá un bloque a `proyectos` en `data/sitio.json`:
 - `color`: `violeta`, `naranja`, `amarillo`, `verde`, `blanco` u `oscuro`.
 - `link`: dejalo en `""` si todavía no tiene web (la tarjeta no es clickeable).
 - `"ancho": true` ocupa dos columnas; `"ancho": "completo"` ocupa todo el ancho.
-- `"imagen": "/img/algo.webp"` pone una imagen arriba de la tarjeta (archivo en `public/img/`, WebP liviana); sumá siempre `"imagenAlt"` con una descripción corta. Con `"imagenAlCostado": true` va a la izquierda del texto (pensada para tarjetas anchas).
+- `"imagen": "/img/algo.webp"` pone una imagen arriba de la tarjeta (archivo en `public/img/`, WebP liviana); sumá siempre `"imagenAlt"` con una descripción corta. Con `"imagenAlCostado": true` va a la izquierda del texto (pensada para tarjetas anchas). No se usa en tarjetas con `links`.
 - `"visible": false` oculta el proyecto (o una red) sin borrarlo.
 - `"links": [{ "texto": "...", "link": "..." }]` muestra una lista de botones (como la tarjeta de canales de YouTube).
 
