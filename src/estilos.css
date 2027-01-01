@@ -66,13 +66,13 @@ footer{font-size:13px;color:var(--tinta-suave);display:flex;justify-content:spac
 }
 @media (max-width:1000px){
   .grilla{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .al-costado .tile-imagen{aspect-ratio:16/10}
+  .al-costado .tile-imagen{width:33%}
 }
 @media (max-width:620px){
   .grilla{grid-template-columns:minmax(0,1fr)}
   .contenedor{padding:16px 14px 32px}
   .tile-imagen{aspect-ratio:16/9}
-  .al-costado .tile-imagen{min-height:200px}
+  .al-costado .tile-imagen{width:42%;min-height:200px}
   .al-costado .tile-cuerpo{padding:20px}
   .inicio,.ancho{grid-column:span 1}
   .inicio{grid-row:auto;padding:28px;min-height:0}
