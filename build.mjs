@@ -12,7 +12,8 @@ const COLORES = ['violeta', 'naranja', 'amarillo', 'verde', 'blanco', 'oscuro'];
 const tarjeta = p => {
   const color = COLORES.includes(p.color) ? p.color : 'blanco';
   const ancho = p.ancho === 'completo' ? ' completo' : p.ancho ? ' ancho' : '';
-  const clases = `tile c-${color}${ancho}`;
+  const imagen = p.imagen && !p.links?.length ? ` con-imagen${p.imagenAlCostado ? ' al-costado' : ''}` : '';
+  const clases = `tile c-${color}${ancho}${imagen}`;
   if (p.links?.length) {
     return `<article class="${clases}">
       <span class="etiqueta">${esc(p.etiqueta)}</span>
@@ -24,9 +25,14 @@ const tarjeta = p => {
     </article>`;
   }
   const flecha = p.link ? ' ↗' : '';
-  const cuerpo = `
-      <span class="etiqueta">${esc(p.etiqueta)}</span>
+  const textos = `<span class="etiqueta">${esc(p.etiqueta)}</span>
       <div><b class="titulo">${esc(p.titulo)}</b><span class="bajada">${esc(p.texto)}${flecha}</span></div>`;
+  const cuerpo = p.imagen
+    ? `
+      <img class="tile-imagen" src="${esc(p.imagen)}" alt="${esc(p.imagenAlt)}">
+      <div class="tile-cuerpo">${textos}</div>`
+    : `
+      ${textos}`;
   return p.link
     ? `<a class="${clases}" href="${esc(p.link)}" target="_blank" rel="noopener">${cuerpo}
     </a>`

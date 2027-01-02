@@ -13,14 +13,39 @@
       "titulo": "Trucardo",
       "texto": "Mi app para jugar al truco",
       "link": "https://trucardo.com.ar",
-      "color": "violeta"
+      "color": "verde",
+      "ancho": true,
+      "imagen": "/img/trucardo.webp",
+      "imagenAlt": "Nombre Trucardo en dorado y tres cartas españolas sobre un paño verde"
+    },
+    {
+      "etiqueta": "App",
+      "titulo": "Arev",
+      "texto": "Mi app de entrenos y salud. Por ahora, con invitación",
+      "link": "https://arev.com.ar",
+      "color": "violeta",
+      "imagen": "/img/arev.webp",
+      "imagenAlt": "Logo de Arev: una A armada con tres piezas"
     },
     {
       "etiqueta": "Emprendimiento",
       "titulo": "Gaiman 3D",
-      "texto": "Pyme de impresión 3D, en armado",
-      "link": "",
-      "color": "naranja"
+      "texto": "Mi tienda de impresiones 3D, en prelanzamiento",
+      "link": "https://gaiman3d.com.ar",
+      "color": "naranja",
+      "imagen": "/img/gaiman-3d.webp",
+      "imagenAlt": "Logo de Gaiman 3D"
+    },
+    {
+      "etiqueta": "Canal de YouTube",
+      "titulo": "Era Ficción",
+      "texto": "Mi canal sobre la ciencia que antes era ficción",
+      "link": "https://www.youtube.com/@EraFiccion",
+      "color": "oscuro",
+      "ancho": true,
+      "imagen": "/img/era-ficcion.webp",
+      "imagenAlt": "Ilustración de un cohete delante de la luna",
+      "imagenAlCostado": true
     },
     {
       "etiqueta": "Ingeniería Electromecánica",
